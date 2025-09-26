@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="15dp">
+
+        <!-- Top Bar with Close Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <ImageButton
+                android:id="@+id/btnClose"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@android:color/transparent"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:contentDescription="Close" />
+        </LinearLayout>
+
+        <!-- Kit Name -->
+        <TextView
+            android:id="@+id/tvKitName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kit Name: Vegetable Pest Defense Kit"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:paddingBottom="8dp" />
+
+        <!-- Kit Uses and Inclusions -->
+        <TextView
+            android:id="@+id/tvKitUses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Uses: Controls common vegetable pests\nIncludes: Organic spray, gloves, mask"
+            android:paddingBottom="8dp" />
+
+        <!-- Recommended Crop -->
+        <TextView
+            android:id="@+id/tvRecommendedCrop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Recommended for: Eggplants, Tomatoes"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvKitPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Price: ₱350.00"
+            android:textColor="#4CAF50"
+            android:textSize="16sp"
+            android:paddingBottom="8dp" />
+
+        <!-- Pickup LGU -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Pickup LGU:"
+            android:paddingBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPickupLGU"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="12dp" />
+
+        <!-- Pickup Date -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pickup Date:"
+            android:paddingBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etPickupDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Select date"
+            android:focusable="false"
+            android:inputType="none"
+            android:padding="10dp"
+            android:drawableEnd="@android:drawable/ic_menu_my_calendar"
+            android:paddingBottom="12dp" />
+
+        <!-- Duration -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rental Duration (days):"
+            android:paddingBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etDuration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter number of days"
+            android:inputType="number"
+            android:paddingBottom="16dp" />
+
+        <!-- Confirm Rental -->
+        <Button
+            android:id="@+id/btnConfirmRental"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirm Rental"
+            android:backgroundTint="#4CAF50"/>
+
+    </LinearLayout>
+</ScrollView>

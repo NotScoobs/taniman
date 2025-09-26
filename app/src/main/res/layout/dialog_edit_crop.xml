@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Crop Image with clickable option -->
+        <ImageView
+            android:id="@+id/editCropImage"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/sample_crop"
+            android:background="@drawable/rounded_background"
+            android:contentDescription="Crop Image"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="4dp" />
+
+        <!-- Crop Name -->
+        <EditText
+            android:id="@+id/editCropName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Crop Name"
+            android:inputType="textPersonName"
+            android:paddingTop="12dp"/>
+
+        <!-- Date Planted -->
+        <EditText
+            android:id="@+id/editDatePlanted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Date Planted (e.g. 2025-09-02)"
+            android:inputType="date" />
+
+        <!-- Harvest Date -->
+        <EditText
+            android:id="@+id/editHarvestDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Est. Harvest Date"
+            android:inputType="date" />
+
+
+
+        <!-- Notes -->
+        <EditText
+            android:id="@+id/editNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Notes"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top" />
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:paddingTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

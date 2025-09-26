@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item android:title="Home"
+        android:icon="@drawable/home_svgrepo_com"
+        android:id="@+id/home"/>
+    <item android:title="Track"
+        android:icon="@drawable/book_ledger_svgrepo_com"
+        android:id="@+id/track"/>
+    <item android:title="Pest Alert"
+        android:icon="@drawable/bug_slash_svgrepo_com"
+        android:id="@+id/pest"/>
+    <item android:title="Gallery"
+        android:icon="@drawable/gallery_wide_svgrepo_com"
+        android:id="@+id/gallery"/>
+    <item android:title="Profile"
+        android:icon="@drawable/profile_round_1342_svgrepo_com"
+        android:id="@+id/profile"/>
+
+
+
+</menu>

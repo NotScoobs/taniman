@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <resources>
+        <!-- Height for BottomSheet so it stays above bottom nav -->
+        <dimen name="bottom_sheet_height">400dp</dimen>
+
+        <!-- Height of your BottomNavigationView -->
+        <dimen name="bottom_navigation_height">56dp</dimen>
+    </resources>
+
